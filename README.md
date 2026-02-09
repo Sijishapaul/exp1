@@ -1,35 +1,72 @@
-aim- introduction to python
+PROGRAM 1 Aim:To assign multiple values to multiple variables and display them line by line using Python.
 
-theory- Python is a high-level, easy-to-learn programming language. Variables are used to store values and Python supports multiple assignments in a single statement. The print() function displays output, and sep is used for formatting.
-Python has different data types such as integer, float, string, and boolean. Arithmetic operators are used to perform basic mathematical operations. The input() function takes user input, which can be type-converted using int().
-The math module provides mathematical functions like logarithm. Conditional statements (if–else) are used to compare values and make decisions in a program.
+Theory: Python allows multiple assignment in a single statement, making life easier and code prettier. The print() function with the sep parameter controls how outputs are separated—because formatting matters, even in code.
 
-althorithm-
-Step 1: Start the program.
-Step 2: Assign multiple string values (apple, cherry, orange) to variables x, y, and z.
-Step 3: Display the values of x, y, and z on separate lines using the print() function with the sep parameter.
-Step 4: Assign values of different data types (integer, float, string, boolean) to variables x, y, w, and z.
-Step 5: Display the data type of each variable using the type() function.
-Step 6: Assign integer values to variables a and b.
-Step 7: Perform arithmetic operations:
+Algorithm:
+
+Assign string values to variables x, y, and z.
+Use the print() function. 3.Set the separator as a newline to print each value on a new line.
+Conclusion: Multiple variable assignment simplifies code and improves readability. Python really said: work smart, not hard.
+
+PROGRAM 2: Aim: To determine and display the data types of different variables in Python.
+
+Theory: Python is dynamically typed, meaning it figures out data types on its own. The type() function reveals the data type of any variable—kind of like a personality test, but for data.
+
+Algorithm:
+
+Assign integer, float, string, and boolean values to variables. 2.Use type() to identify each variable’s data type. 3.Print the results line by line.
+Conclusion: Python efficiently handles multiple data types, and type() helps verify them instantly. Zero confusion. Maximum clarity.
+
+PROGRAM 3: Aim: To perform basic arithmetic operations on two numbers.
+
+Theory: Python supports standard arithmetic operators:
 
 Addition
-
 Subtraction
+Multiplication / Division ** Exponentiation Math in Python is direct and expressive—no drama, just results.
+Algorithm: 1.Assign two numeric values to variables. 2.Apply arithmetic operators. 3.Display the results with labels.
 
-Multiplication
+Conclusion: Python handles mathematical operations smoothly and accurately, making it ideal for calculations of all scales.
 
-Division
+PROGRAM 4: Aim: To perform and display multiple arithmetic operations using a single print statement.
 
-Exponentiation
+Theory: The print() function can display multiple expressions at once. Using sep="\n" improves readability by placing each result on a new line.
 
-Step 8: Display the results of all arithmetic operations using the print() function.
-Step 9: Accept user input for variables a and b using the input() function and convert them into integers.
-Step 10: Perform and display arithmetic operations on the user-entered values.
-Step 11: Import the math module.
-Step 12: Calculate the base-10 logarithm of a number using math.log10() and display the result.
-Step 13: Compare two values using an if-else conditional statement.
-Step 14: Display the appropriate message based on the comparison result.
-Step 15: Stop the program.
+Algorithm: 1.Assign values to two variables. 2.Perform arithmetic operations. 3.Print all results using a single print() statement with newline separation.
 
-conclusion- This experiment helped understand basic Python concepts such as variables, data types, input/output, arithmetic operations, mathematical functions, and conditional statements.
+Conclusion: Combining operations in one print statement reduces code length while keeping output clean and readable.
+
+PROGRAM 5: Aim: To perform arithmetic operations on user-entered values.
+
+Theory: The input() function accepts data as strings, which must be converted using int() or float() for calculations. User input makes programs interactive—because static code is kinda boring.
+
+Algorithm: 1.Prompt the user to enter values. 2.Convert inputs to integers. 3.Perform arithmetic operations. 4.Display results neatly.
+
+Conclusion: User input increases program flexibility and interaction. Python ensures smooth conversion and calculation.
+
+PROGRAM 6: Aim: To calculate the area of a circle using Python.
+
+Theory: The area of a circle is calculated using: Area = π × r² The math module provides the constant pi for accurate calculations.
+
+Algorithm:
+
+Import the math module.
+Accept radius input from the user.
+Apply the area formula. 4.Display the result.
+Conclusion: Python’s math module enables precise mathematical computations with minimal effort.
+
+PROGRAM 7: Aim: To calculate the base-10 logarithm of a number.
+
+Theory: Logarithms are widely used in mathematics and science. Python’s math.log10() function computes logarithms accurately.
+
+Algorithm: 1.Import the math module. 2.Use math.log10() on a numeric value. 3.Display the result.
+
+Conclusion: Python simplifies complex mathematical functions through its built-in libraries.
+
+PROGRAM 8: Aim: To compare two numbers and display the result using conditional statements.
+
+Theory: Conditional statements control the flow of execution based on conditions. The if–else structure helps in decision-making processes.
+
+Algorithm: 1.Assign values to two variables. 2.Compare them using a relational operator. 3.Display the appropriate message based on the condition.
+
+Conclusion: Conditional statements enable logical decision-making, making programs dynamic and intelligent.
